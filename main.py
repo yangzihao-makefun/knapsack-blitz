@@ -3,6 +3,7 @@ from bisect import bisect_right
 
 
 def solve_case(items, cap):
+    # Exact answer, cheapest method per case shape (see below).
     # Drop unusable items: too heavy to ever take, or worth nothing.
     usable = [(w, v) for w, v in items if w <= cap and v > 0]
     if not usable:
